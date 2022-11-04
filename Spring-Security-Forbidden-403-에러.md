@@ -34,6 +34,6 @@ public enum UserRole {
 </code>
 </pre>
 
-## ROLE_ 이라는 접두어가 자동으로 붙어서 권한을 확인하기 때문에 DB에 권한을 저장하는 경우에도 ROLE_ 접두어를 붙여서 저장해야함
+### ROLE_ 이라는 접두어가 자동으로 붙어서 권한을 확인하기 때문에 DB에 권한을 저장하는 경우에도 ROLE_ 접두어를 붙여서 저장해야함
 
 [참고 자료]<https://ruzun88.github.io/spring/security/403-forbidden.html#filter-%E1%84%83%E1%85%B3%E1%86%AF%E1%84%8B%E1%85%A7%E1%84%83%E1%85%A1-%E1%84%87%E1%85%A9%E1%84%80%E1%85%B5>
