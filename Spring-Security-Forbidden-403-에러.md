@@ -17,7 +17,8 @@
 
 ### 문제 해결
 
-`public enum UserRole {
+`
+public enum UserRole {
     ROLE_USER("ROLE_USER"), ROLE_ADMIN("ROLE_ADMIN");
 
     private String text;
@@ -25,6 +26,7 @@
 
     public String getText() { return text; }
 }
+
 `
 ## ROLE_ 이라는 접두어가 자동으로 붙어서 권한을 확인하기 때문에 DB에 권한을 저장하는 경우에도 ROLE_ 접두어를 붙여서 저장해야함
 
