@@ -1,4 +1,4 @@
-<strong>Jenkins를 통해 CI/CD pipeline을 구축</strong>
+<strong>Jenkins를 사용하여 CI/CD pipeline을 구축</strong>
 <br>
 ![cicd](https://user-images.githubusercontent.com/65946607/204679709-466bba40-9030-40b5-9476-f90945563c3b.png)
 <br>
