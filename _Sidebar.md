@@ -4,6 +4,7 @@
 * [깃 브랜치 전략](https://github.com/Purple-Print/network-server/wiki/Git-Branch-Strategy)
 * [CI/CD](https://github.com/Purple-Print/network-server/wiki/CI--CD)
 * [융합 구조도](https://github.com/Purple-Print/network-server/wiki/PurplePrint-Network-%EC%9C%B5%ED%95%A9%EA%B5%AC%EC%A1%B0%EB%8F%84)
+* [ERD](https://github.com/Purple-Print/network-server/wiki/ERD)
 
 ### Trouble Shooting
 * [WSL EC2 연결 문제](https://github.com/Purple-Print/network-server/wiki/WSL-EC2-%EC%97%B0%EA%B2%B0-%EB%AC%B8%EC%A0%9C)
