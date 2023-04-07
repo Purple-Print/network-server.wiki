@@ -5,6 +5,7 @@
 * [CI/CD](https://github.com/Purple-Print/network-server/wiki/CI--CD)
 * [융합 구조도](https://github.com/Purple-Print/network-server/wiki/PurplePrint-Network-%EC%9C%B5%ED%95%A9%EA%B5%AC%EC%A1%B0%EB%8F%84)
 * [ERD](https://github.com/Purple-Print/network-server/wiki/ERD)
+* [고려한 점](https://github.com/Purple-Print/network-server/wiki/%EA%B3%A0%EB%A0%A4%ED%95%9C-%EC%A0%90)
 
 ### Trouble Shooting
 * [WSL EC2 연결 문제](https://github.com/Purple-Print/network-server/wiki/WSL-EC2-%EC%97%B0%EA%B2%B0-%EB%AC%B8%EC%A0%9C)
